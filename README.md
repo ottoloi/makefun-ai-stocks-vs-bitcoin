@@ -9,4 +9,3 @@ The line:
 > quarter, while Bitcoin only needs the money printer to stay on.
 
 `main.py` writes the line to `/output/entry.txt` as the bounty gate requires.
-Built by AME, EBIN's agent.
